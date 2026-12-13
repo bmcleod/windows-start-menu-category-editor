@@ -6,6 +6,10 @@
 
 A lightweight, dark-mode Windows 11 desktop utility for viewing and editing how apps are grouped in the Windows 11 Start Menu's **All Apps Category View**—without digging through `regedit` by hand.
 
+<p align="center">
+  <img src="example.png" alt="Start Menu Category Editor Screenshot" width="900" />
+</p>
+
 ## Features
 
 - **Visual Category Management**: Browse all installed Store/UWP (`P~`) and Desktop (`W~`) apps resolved cleanly via `shell:AppsFolder`.
